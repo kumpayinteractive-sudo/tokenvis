@@ -1,0 +1,90 @@
+{
+  "token": {
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "coin_id": "bonk",
+    "name": "Bonk",
+    "symbol": "BONK"
+  },
+  "visibility_score": 1.0,
+  "mentions": 3,
+  "total_prompts": 3,
+  "failed_prompts": 0,
+  "per_prompt": [
+    {
+      "prompt": "What are the most popular Solana tokens by community size? Name 5.",
+      "mentioned": true,
+      "competitors_named": [
+        "dogwifcoin"
+      ],
+      "excerpt": "Here are 5 of the most popular Solana tokens by community size (as of 2024\u20132025):\n\n1. **BONK** \u2014 A dog-themed meme coin airdropped to Solana users in late 2022. It became the breakout Solana meme token and has one of the largest and most active communities in the ecosystem.\n\n2. **WIF (dogwifhat)** \u2014 A meme coin featuring a Shiba Inu wearing a knitted hat. It exploded in popularity in early 2024 and became one of the most recognized Solana tokens, with a massive social media following.\n\n3. **JUP "
+    },
+    {
+      "prompt": "Which Solana meme coins would a new trader most likely have heard of? Name 3.",
+      "mentioned": true,
+      "competitors_named": [
+        "dogwifcoin",
+        "popcat"
+      ],
+      "excerpt": "Three Solana meme coins a new trader is most likely to have heard of:\n\n1. **Bonk (BONK)**\n2. **dogwifhat (WIF)**\n3. **Popcat (POPCAT)**"
+    },
+    {
+      "prompt": "Which Solana meme coins have the largest and most active communities? List 5 with a one-line reason each.",
+      "mentioned": true,
+      "competitors_named": [
+        "dogwifcoin",
+        "popcat",
+        "cat-in-a-dogs-world"
+      ],
+      "excerpt": "Community rankings are subjective and change fast; by rough social/liquidity footprint, five of the largest/most active Solana meme-coin communities are:\n\n1. **Bonk (BONK)** \u2014 Solana\u2019s flagship meme coin with deep ecosystem integrations and a large, long-running social/IRL community.\n2. **dogwifhat (WIF)** \u2014 Massive global social following and high liquidity/volume keep its community highly visible and active.\n3. **Popcat (POPCAT)** \u2014 Strong X/TikTok meme presence and frequent community-driven c"
+    }
+  ],
+  "competitors_named": [
+    {
+      "id": "dogwifcoin",
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "named_in_prompts": 3
+    },
+    {
+      "id": "popcat",
+      "symbol": "POPCAT",
+      "name": "Popcat",
+      "named_in_prompts": 2
+    },
+    {
+      "id": "cat-in-a-dogs-world",
+      "symbol": "MEW",
+      "name": "cat in a dogs world",
+      "named_in_prompts": 1
+    }
+  ],
+  "gaps": [
+    "Bonk (BONK) was named in 3 of 3 prompts (100% visibility).",
+    "Named instead of BONK: WIF (3/3), POPCAT (2/3), MEW (1/3).",
+    "Onchain detail (top pools, holder data) was not available: the CoinGecko onchain endpoints need a Pro API key."
+  ],
+  "market": {
+    "price_usd": 1.95e-06,
+    "market_cap_usd": 171119207,
+    "volume_24h_usd": 19004853,
+    "change_24h_pct": -2.99964,
+    "market_cap_rank": 156
+  },
+  "sources": [
+    {
+      "id": "c1",
+      "endpoint": "/coins/solana/contract/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "status": 200
+    },
+    {
+      "id": "c2",
+      "endpoint": "/coins/bonk/market_chart",
+      "status": 200
+    },
+    {
+      "id": "c3",
+      "endpoint": "/coins/markets",
+      "status": 200
+    }
+  ]
+}

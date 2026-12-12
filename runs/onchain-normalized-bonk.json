@@ -1,0 +1,81 @@
+{
+ "price_usd": 1.892625598e-06,
+ "total_reserve_usd": 1260135.9720223036,
+ "volume_24h_usd": 211525.466063015,
+ "market_cap_usd": 166540176.945235,
+ "fdv_usd": 166540176.945235,
+ "normalized_total_supply": 87994253665285.9,
+ "top_pools": [
+  {
+   "name": "Bonk / SOL",
+   "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+   "dex": "orca",
+   "reserve_usd": 182318.6705,
+   "volume_24h_usd": 74462.4110494057,
+   "price_change_24h_pct": 1.79,
+   "buys_24h": 2548,
+   "sells_24h": 3588,
+   "unique_traders_24h": 1958,
+   "pool_created_at": "2026-05-01T00:00:04Z"
+  },
+  {
+   "name": "Bonk / USDC",
+   "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+   "dex": "meteora",
+   "reserve_usd": 148115.0318,
+   "volume_24h_usd": 61256.5672034851,
+   "price_change_24h_pct": 3.82,
+   "buys_24h": 350,
+   "sells_24h": 373,
+   "unique_traders_24h": 279,
+   "pool_created_at": "2026-05-01T01:08:20Z"
+  },
+  {
+   "name": "Bonk / SOL",
+   "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+   "dex": "orca",
+   "reserve_usd": 78236.6746,
+   "volume_24h_usd": 368.0138553321,
+   "price_change_24h_pct": 0.6,
+   "buys_24h": 63,
+   "sells_24h": 56,
+   "unique_traders_24h": 69,
+   "pool_created_at": "2023-07-05T14:39:01Z"
+  },
+  {
+   "name": "Bonk / USDC",
+   "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+   "dex": "zerofi",
+   "reserve_usd": 57401.7268,
+   "volume_24h_usd": 22044.3674833303,
+   "price_change_24h_pct": 1.91,
+   "buys_24h": 722,
+   "sells_24h": 777,
+   "unique_traders_24h": 1170,
+   "pool_created_at": "2026-06-16T19:28:58Z"
+  },
+  {
+   "name": "Bonk / SOL",
+   "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+   "dex": "orca",
+   "reserve_usd": 45434.1062,
+   "volume_24h_usd": 3334.8060987848,
+   "price_change_24h_pct": 1.95,
+   "buys_24h": 189,
+   "sells_24h": 252,
+   "unique_traders_24h": 191,
+   "pool_created_at": "2023-07-05T14:33:04Z"
+  }
+ ],
+ "holders": {
+  "count": 1015303,
+  "top_10_pct": 40.3815,
+  "rest_pct": 38.1814,
+  "last_updated": "2026-12-12T16:50:18Z"
+ },
+ "gt_score": 59.32028571428572,
+ "mint_authority": "no",
+ "freeze_authority": "no",
+ "is_honeypot": "unknown",
+ "developer_holding_pct": 0.0
+}

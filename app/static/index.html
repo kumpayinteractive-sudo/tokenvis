@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokenVis — AI visibility for Solana tokens</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  input { width: 100%; padding: .5rem; font-size: 1rem; box-sizing: border-box; }
+  button { padding: .5rem 1rem; font-size: 1rem; margin-top: .5rem; cursor: pointer; }
+  pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; white-space: pre-wrap; }
+  .muted { color: #666; font-size: .9rem; }
+  .score { font-size: 2rem; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>TokenVis</h1>
+<p>AI-visibility agent for Solana tokens. Paste a token contract address: the agent pulls CoinGecko market data, then asks an LLM buyer-style questions and records whether the token gets named.</p>
+
+<h2>1. Token snapshot</h2>
+<input id="addr" value="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" placeholder="Solana token contract address (e.g. BONK)">
+<br>
+<button onclick="run('snapshot')">Get snapshot</button>
+<button onclick="run('visibility')">Run visibility check (5 prompts)</button>
+<pre id="out">Results appear here.</pre>
+
+<h2>2. Wallet scan (read-only)</h2>
+<input id="wallet" placeholder="Solana wallet address">
+<br>
+<button onclick="runWallet()">Scan wallet holdings</button>
+<pre id="walletOut">Needs a CoinGecko Pro (Analyst) key; without one the API says so instead of failing.</pre>
+
+<script>
+async function call(path, opts) {
+  const res = await fetch(path, opts);
+  const data = await res.json();
+  return { status: res.status, data };
+}
+async function run(kind) {
+  const addr = document.getElementById('addr').value.trim();
+  const out = document.getElementById('out');
+  out.textContent = 'Loading…';
+  if (kind === 'snapshot') {
+    const r = await call('/api/token/' + encodeURIComponent(addr));
+    out.textContent = JSON.stringify(r, null, 2);
+  } else {
+    const r = await call('/api/visibility', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ address: addr, num_prompts: 5 })
+    });
+    out.textContent = JSON.stringify(r, null, 2);
+  }
+}
+async function runWallet() {
+  const addr = document.getElementById('wallet').value.trim();
+  const out = document.getElementById('walletOut');
+  out.textContent = 'Loading…';
+  const r = await call('/api/wallet/' + encodeURIComponent(addr));
+  out.textContent = JSON.stringify(r, null, 2);
+}
+</script>
+<p class="muted">Market data by CoinGecko API. Visibility scores are computed by TokenVis, not CoinGecko. Built for the Long Tail hackathon (CoinGecko API × Superteam, AI Agents track).</p>
+</body>
+</html>
